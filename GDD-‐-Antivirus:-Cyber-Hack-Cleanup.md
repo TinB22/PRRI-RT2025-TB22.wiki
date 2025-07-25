@@ -1,16 +1,5 @@
 <!DOCTYPE html>
 <html lang="hr">
-<head>
-  <meta charset="UTF-8">
-  <title>Antivirus: Cyber Hack Cleanup</title>
-  <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
-    h1, h2, h3 { color: #333; }
-    ul { margin-left: 20px; }
-    table { border-collapse: collapse; margin-top: 10px; }
-    table, th, td { border: 1px solid #555; padding: 6px 12px; }
-  </style>
-</head>
 <body>
 
 <h1>1. Naslovna stranica</h1>
