@@ -105,7 +105,7 @@
 <h1>8. Tehnički opis</h1>
 <p><strong>Engine:</strong> Python + Pygame (raycasting FPS) <br>
 <strong>Tehnike:</strong> Sprite layering, animacije s deque, health i ammo prikaz, glavni izbornik, automatsko generiranje levela <br>
-<strong>Platforma:</strong> Windows, Linux</p>
+<strong>Platforma:</strong> Windows</p>
 
 <h1>9. Plan razvoja</h1>
 <table border="1">
