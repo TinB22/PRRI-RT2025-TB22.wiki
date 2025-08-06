@@ -92,9 +92,7 @@
 <h1>7. Zvuk i glazba</h1>
 <p><strong>Glazba:</strong></p>
 <ul>
-  <li>Glavna tema: synthwave/cyberpunk soundtrack</li>
-  <li>Victory jingle: synth high pitch "clean" zvuk</li>
-  <li>Game over: glitch efekt + glitchy synth ton</li>
+  <li>Glavna tema: isti soundtrack kao što je bio i u početnoj verziji</li>
 </ul>
 
 <p><strong>Efekti:</strong></p>
