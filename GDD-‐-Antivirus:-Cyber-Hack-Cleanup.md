@@ -3,124 +3,130 @@
 <body>
 
 <h1>1. Naslovna stranica</h1>
-<p><strong>Naziv igre:</strong> Antivirus: Cyber Hack Cleanup <br>
-<strong>Datum:</strong> 25.07.2025 <br>
-<strong>Inačica:</strong> 1.0 <br>
+<p><strong>Naziv igre:</strong> Antivirus: Cyber Hack <br>
+<strong>Datum:</strong> 30.07.2025 <br>
+<strong>Inačica:</strong> 1.1 <br>
 <strong>Članovi tima:</strong> Tin Barbarić</p>
 
 <h1>2. Sadržaj</h1>
-<p>Ovaj dokument pruža cjelovit pregled igre Antivirus: Cyber Hack Cleanup. 
-Sadrži informacije o konceptu igre, igrivosti, narativu, vizualima, tehničkim aspektima i planu razvoja. 
-Služi kao referenca za razvoj igre i buduće proširenje.</p>
+<p>Ovaj dokument opisuje konačnu verziju igre Antivirus: Cyber Hack Cleanup, uključujući mehanike, razine, neprijatelje, tehničku implementaciju, umjetnički stil i plan razvoja. Dokument služi kao referenca za razvoj igre, evaluaciju i moguća buduća proširenja.</p>
 
 <h1>3. Sažetak</h1>
-<p><strong>Koncept igre:</strong> Igrač preuzima ulogu antivirusnog programa koji ulazi u zaraženi računalni sustav kako bi eliminirao prijetnje – trojance, crve i malware. 
-Igra se odvija kroz 3 levela-labirinta, svaki s različitim neprijateljima i mehanikama. Završni cilj je doći do matične ploče i uništiti glavnog malware bossa.</p>
+<p><strong>Koncept igre:</strong> Igrač preuzima ulogu antivirusnog programa koji se infiltrira u zaraženi računalni sustav s ciljem eliminacije digitalnih prijetnji — trojanaca, crva i završnog malware bossa. Gameplay je podijeljen u tri razine-labirinta, s progresivnom težinom i unikatnim mehanikama po razini.</p>
 
-<p><strong>Jedinstvenost:</strong></p>
+<p><strong>Jedinstvenost igre:</strong></p>
 <ul>
-  <li>Pixel-art retro cyberpunk estetika</li>
+  <li>Raycasting FPS engine pisan u Pythonu</li>
   <li>Kombinacija FPS shoot ‘em up gameplaya i labirint strukture</li>
-  <li>Svaki neprijatelj ima vlastite animacije (attack, damage, death)</li>
-  <li>Boss fight na kraju igre s posebnim napadima</li>
+  <li>Animirani neprijatelji s različitim fazama (idle, walk, attack, pain, death)</li>
+  <li>Ključ/firewall mehanika za otključavanje razina</li>
+  <li>Infinite ammo oružje na 3. levelu</li>
+  <li>Vizualno privlačan pixel-art cyberpunk stil i animirani spriteovi</li>
+  <li>Korištenje health prikaza, win/game over ekrana, reload animacije i glavnog izbornika</li>
 </ul>
 
 <p><strong>Ciljna publika:</strong></p>
 <ul>
-  <li>Ljubitelji retro pucačina i arcade FPS igara</li>
-  <li>Igrači koji vole pixel art i cyber-teme</li>
-  <li>Casual i mid-core publika (kraće sesije, 3 levela)</li>
+  <li>Ljubitelji retro i indie pucačina</li>
+  <li>Casual i mid-core igrači</li>
+  <li>Entuzijasti Python programiranja i pixel-art estetike</li>
 </ul>
 
 <h1>4. Igranje</h1>
 <p><strong>Osnovne mehanike:</strong></p>
 <ul>
-  <li>Igrač se kreće kroz 3D labirint (raycasting FPS)</li>
-  <li>Puca i eliminira neprijatelje (trojance, crve, malware)</li>
-  <li>Na početku svakog levela postoje kratke upute za cilj i mehanike</li>
-  <li>Nakon svakog levela, igrač prelazi na sve teži level s novim neprijateljem</li>
+  <li>Kretanje kroz 3D raycasting labirinte</li>
+  <li>Borba pomoću različitih oružja s animacijama pucanja i reloadanja</li>
+  <li>Prikupljanje ključeva za otključavanje firewall-a</li>
+  <li>Svaka razina ima vlastitog neprijatelja i tematske teksture</li>
+  <li>Pauziranje igre (tipka P)</li>
+  <li>Glavni izbornik sa slikom u pozadini</li>
 </ul>
 
 <p><strong>Leveli:</strong></p>
 <ul>
-  <li>Level 1: Trojanac – osnovni neprijatelj</li>
-  <li>Level 2: Worm – brži i agresivniji</li>
-  <li>Level 3: Malware Boss – završni boss fight na matičnoj ploči</li>
+  <li>Level 1 – Trojanac: osrednji neprijatelj, sporiji, visok HP</li>
+  <li>Level 2 – Worm: brži, slabiji, ali agresivniji</li>
+  <li>Level 3 – Malware Boss: završni boss fight s posebnim fazama</li>
 </ul>
 
 <p><strong>Progresija igre:</strong></p>
 <ul>
-  <li>Igra ima 3 levela i završni boss fight</li>
-  <li>Svaki level ima checkpointe (spawn pozicije)</li>
-  <li>Nakon svakog levela, igrač dobiva kratki briefing za sljedeći</li>
+  <li>3 razine sa sve većom težinom i posebnim neprijateljima</li>
+  <li>Kada svi neprijatelji umru i igrač uzme ključ, može otključati firewall</li>
+  <li>Nakon 3. razine pojavljuje se pobjednički ekran s tematskom slikom</li>
 </ul>
 
 <p><strong>Izazovi i nagrade:</strong></p>
 <ul>
-  <li>Svaki neprijatelj ima drugačiji način napada</li>
-  <li>Boss ima faze napada (plavi udar iz usta, spawn manjih virusa)</li>
-  <li>Igrač na kraju dobiva ekran pobjede ili game over screen</li>
+  <li>Svaki neprijatelj ima drugačiji način ponašanja</li>
+  <li>Boss koristi specijalne napade</li>
+  <li>Dodane animacije oružja i reloadanja</li>
+  <li>Povratna vizualna informacija za svaki pogodak</li>
 </ul>
 
 <h1>5. Priča i okružje</h1>
-<p><strong>Narativ:</strong> Računalni sustav je zaražen malwareom koji prijeti uništiti sve podatke. Antivirus (igrač) se pokreće kako bi očistio sve prijetnje i na kraju eliminirao malware bossa.</p>
+<p><strong>Narativ:</strong> Sustav je zaražen malicioznim kodom. Antivirus se pokreće kako bi iznutra očistio prijetnje i spasio podatke.</p>
 
-<p><strong>Postavke svijeta:</strong></p>
+<p><strong>Okruženje:</strong></p>
 <ul>
-  <li>Radnja je unutar računalnog sustava (labirint – pločice, žice, čipovi)</li>
-  <li>Neprijatelji su digitalni entiteti u cyberpunk pixel stilu</li>
+  <li>Unutrašnjost računala u pixel-art cyber stilu</li>
+  <li>Zidovi su čipovi, teksture PCB-a, firewall barijere</li>
+  <li>Svjetlosni efekti, animirani spriteovi, cyber detalji</li>
 </ul>
 
 <h1>6. Vizuali</h1>
-<p><strong>Vizualni stil:</strong></p>
+<p><strong>Stil:</strong></p>
 <ul>
-  <li>Pixel-art cyberpunk/glitch estetika</li>
-  <li>Boje: neon plava, magenta, ljubičasta</li>
+  <li>Pixel-art u retro cyberpunk stilu</li>
+  <li>Boje: neon plava, cyan, ljubičasta, crvena</li>
 </ul>
 
 <p><strong>Dizajn likova i objekata:</strong></p>
 <ul>
-  <li>Igrač: antivirusni program (FPS perspektiva)</li>
-  <li>Neprijatelji: trojanac, worm, malware boss (spriteovi za attack, damage, death)</li>
-  <li>Efekti: plavi i zeleni projektili, cyber "vatre"</li>
+  <li>Igrač: antivirus (FPS perspektiva)</li>
+  <li>Neprijatelji: trojanac, worm, malware boss</li>
+  <li>Efekti: ključ, firewall vrata, svjetlosne animacije</li>
 </ul>
 
 <h1>7. Zvuk i glazba</h1>
 <p><strong>Glazba:</strong></p>
 <ul>
   <li>Glavna tema: synthwave/cyberpunk soundtrack</li>
-  <li>Victory jingle: energičan zvuk pobjede</li>
-  <li>Game over jingle: glitchy porazni ton</li>
+  <li>Victory jingle: synth high pitch "clean" zvuk</li>
+  <li>Game over: glitch efekt + glitchy synth ton</li>
 </ul>
 
-<p><strong>Zvukovi:</strong></p>
+<p><strong>Efekti:</strong></p>
 <ul>
-  <li>Pucnjevi</li>
-  <li>Damage efekti</li>
-  <li>Death efekti za neprijatelje</li>
+  <li>Pucnjevi i reload zvuk</li>
+  <li>Efekti boli i smrti za NPC-e</li>
+  <li>Napadi bossa i zvuk primanja štete</li>
 </ul>
 
 <h1>8. Tehnički opis</h1>
 <p><strong>Engine:</strong> Python + Pygame (raycasting FPS) <br>
-<strong>Resursi:</strong> pixel art spriteovi (napadi, smrti, animacije) <br>
-<strong>Platforma:</strong> Windows/Linux/Mac</p>
+<strong>Tehnike:</strong> Sprite layering, animacije s deque, health i ammo prikaz, glavni izbornik, automatsko generiranje levela <br>
+<strong>Platforma:</strong> Windows, Linux</p>
 
 <h1>9. Plan razvoja</h1>
-<table>
+<table border="1">
   <tr><th>Tjedan</th><th>Aktivnosti</th></tr>
-  <tr><td>1</td><td>Planiranje, definiranje mehanika i spriteova</td></tr>
-  <tr><td>2–3</td><td>Izrada osnovne raycasting igre (kretanje, pucanje)</td></tr>
-  <tr><td>4–5</td><td>Dodavanje neprijatelja i AI ponašanja</td></tr>
-  <tr><td>6</td><td>Dodavanje levela i osnovne logike progresije</td></tr>
-  <tr><td>7</td><td>Dodavanje boss fight mehanika i animacija</td></tr>
-  <tr><td>8</td><td>Završno poliranje, testiranje i dokumentacija</td></tr>
+  <tr><td>1</td><td>Planiranje, definiranje ideje i mehanika</td></tr>
+  <tr><td>2–3</td><td>Raycasting engine, HUD, oružje i health mehanike</td></tr>
+  <tr><td>4–5</td><td>Implementacija NPC-a, AI i animacija</td></tr>
+  <tr><td>6</td><td>Dodavanje level dizajna i spawn mehanizama</td></tr>
+  <tr><td>7</td><td>Implementacija boss fighta, firewalla i ključeva</td></tr>
+  <tr><td>8</td><td>Glavni izbornik, win/lose ekran, završno testiranje i dokumentacija</td></tr>
 </table>
 
-<h1>10. Izlazi projekta</h1>
+<h1>10. Izlazni rezultati</h1>
 <ul>
-  <li>Igra (FPS pucačina u cyberpunk stilu)</li>
+  <li>Raycasting FPS igra s 3 razine</li>
+  <li>Unikatni neprijatelji i oružja</li>
+  <li>Kompletna dokumentacija i GDD</li>
+  <li>Prezentacija s prikazom gameplaya</li>
   <li>GitHub repozitorij (kod + spriteovi)</li>
-  <li>Prezentacija s gameplay prikazom</li>
 </ul>
 
 </body>
