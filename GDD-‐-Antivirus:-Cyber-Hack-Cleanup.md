@@ -7,6 +7,7 @@
 <strong>Datum:</strong> 30.07.2025 <br>
 <strong>Inačica:</strong> 1.1 <br>
 <strong>Članovi tima:</strong> Tin Barbarić</p>
+<p>itch.io stranica: </p> <a>https://tinb22.itch.io/cyberhack-prri2025/devlog/1003199/cyber-hack</a>
 
 <h1>2. Sadržaj</h1>
 <p>Ovaj dokument opisuje konačnu verziju igre Antivirus: Cyber Hack Cleanup, uključujući mehanike, razine, neprijatelje, tehničku implementaciju, umjetnički stil i plan razvoja. Dokument služi kao referenca za razvoj igre, evaluaciju i moguća buduća proširenja.</p>
